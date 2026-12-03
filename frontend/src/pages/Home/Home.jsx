@@ -7,7 +7,8 @@ const Home = () => {
 
   const fetchBlog = async () => {
     try {
-      const response = await axios.get("http://localhost:4000/api/blog/list");
+      // const response = await axios.get("http://localhost:4000/api/blog/list");
+      const response = await axios.get("https://blog-website-backend-1eyz.onrender.com/api/blog/list");
 
       if (response.data.success) {
         setBlogs(response.data.data);
