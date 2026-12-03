@@ -6,8 +6,8 @@ import "./BlogDetails.css";
 const BlogDetails = () => {
 
   const { id } = useParams();
-  const url = "http://localhost:4000";
-
+  // const url = "http://localhost:4000";
+   const url = "https://blog-website-backend-1eyz.onrender.com"
   const [blog, setBlog] = useState(null);
   const [comment, setComment] = useState("");
 
