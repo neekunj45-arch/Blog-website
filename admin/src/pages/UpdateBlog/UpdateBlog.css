@@ -1,0 +1,47 @@
+
+.update-wrapper {
+    width: 100%;
+    padding: 30px;
+  }
+  
+  .update-card {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+  
+  .update-card .title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: black;
+  }
+  
+  .update-card label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  .update-card input,
+  .update-card textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .image-section {
+    margin-bottom: 15px;
+  }
+  
+  .img-box img {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
