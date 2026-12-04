@@ -5,7 +5,9 @@ import { Link } from "react-router-dom";
 
 const ViewBlog = () => {
 
-  const url = "http://localhost:4000"
+  // const url = "http://localhost:4000"
+  const url = "https://blog-website-backend-1eyz.onrender.com";
+  
   const [blog, setBlog] = useState([])
 
   const fetchBlog = async () => {
