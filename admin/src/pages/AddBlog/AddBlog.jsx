@@ -5,7 +5,8 @@ import axios from "axios";
 
 const AddBlog = () => {
 
-  const url = "http://localhost:4000";
+  // const url = "http://localhost:4000";
+  const url = "https://blog-website-backend-1eyz.onrender.com";
 
   const [image, setImage] = useState(null);
 
