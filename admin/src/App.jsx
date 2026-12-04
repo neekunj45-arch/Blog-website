@@ -3,7 +3,7 @@ import Navbar from "./components/Navbar/Navbar";
 import Sidebar from "./components/Sidebar/Sidebar";
 import AddBlog from "./pages/AddBlog/AddBlog";
 import { Routes, Route } from "react-router-dom";
-import ViewBlog from "./pages/ViewBlog/ViewBLog";
+import ViewBlog from "./pages/ViewBlog/ViewBlog";
 import UpdateBlog from "./pages/UpdateBlog/UpdateBlog";
 
 function App() {
